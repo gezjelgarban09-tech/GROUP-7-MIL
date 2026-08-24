@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Group | Together We Achieve More</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#071426;color:#fff;line-height:1.6;
+      overflow-x:hidden;
+    }
+    .hero{
+      min-height:100vh;display:flex;align-items:center;justify-content:center;
+      padding:40px 20px;position:relative;overflow:hidden;
+      background:
+        radial-gradient(circle at 20% 20%,rgba(40,110,190,.28),transparent 30%),
+        radial-gradient(circle at 85% 70%,rgba(0,190,255,.18),transparent 28%),
+        linear-gradient(135deg,#071426,#0d2948 55%,#06101f);
+    }
+    .orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.25;border:1px solid #8ccfff}
+    .orb.one{width:280px;height:280px;left:-100px;top:70px}
+    .orb.two{width:380px;height:380px;right:-160px;bottom:-80px}
+    .hero-inner{max-width:1100px;width:100%;display:grid;grid-template-columns:1fr 1.05fr;gap:45px;align-items:center;position:relative;z-index:1}
+    .tag{display:inline-block;padding:8px 15px;border:1px solid rgba(255,255,255,.25);border-radius:30px;font-size:12px;letter-spacing:3px;text-transform:uppercase;background:rgba(255,255,255,.06)}
+    h1{font-size:clamp(48px,8vw,88px);line-height:.95;margin:18px 0}
+    h1 span{display:block;color:#9fd8ff}
+    .subtitle{font-size:18px;color:#c7d8e8;max-width:500px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    button,.btn{
+      border:0;border-radius:14px;padding:14px 22px;font-weight:700;cursor:pointer;
+      text-decoration:none;display:inline-block;transition:.25s;
+    }
+    .primary{background:#fff;color:#0a2038;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .secondary{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.2)}
+    button:hover,.btn:hover{transform:translateY(-3px)}
+    .photo-frame{
+      padding:12px;border-radius:28px;background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.22);box-shadow:0 30px 70px rgba(0,0,0,.35);
+      transform:rotate(1.5deg);
+    }
+    .photo-frame img{display:block;width:100%;border-radius:20px}
+    section{padding:85px 20px}
+    .wrap{max-width:1100px;margin:auto}
+    .section-title{text-align:center;font-size:38px;margin-bottom:10px}
+    .section-sub{text-align:center;color:#aebfd0;margin-bottom:42px}
+    .members{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{
+      background:linear-gradient(145deg,#102c4a,#0b1d32);border:1px solid rgba(255,255,255,.12);
+      border-radius:20px;padding:22px;text-align:center;transition:.3s;
+    }
+    .card:hover{transform:translateY(-8px);border-color:rgba(159,216,255,.5)}
+    .number{width:42px;height:42px;margin:0 auto 15px;border-radius:50%;display:grid;place-items:center;background:#173e63;color:#9fd8ff;font-weight:800}
+    .card h3{font-size:18px;margin-bottom:5px}
+    .role{font-size:12px;color:#91aec6;letter-spacing:1px;text-transform:uppercase}
+    .quote{
+      margin-top:55px;text-align:center;padding:35px;border-radius:25px;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)
+    }
+    .quote p{font-size:25px;font-weight:700}
+    .quote small{display:block;color:#9eb4c8;margin-top:8px}
+    footer{text-align:center;padding:35px 20px;color:#7891a8;border-top:1px solid rgba(255,255,255,.08)}
+    .hidden{display:none}
+    #membersSection{background:linear-gradient(#071426,#091c30)}
+    @media(max-width:850px){
+      .hero-inner{grid-template-columns:1fr}
+      .hero-copy{text-align:center}
+      .subtitle{margin:auto}
+      .buttons{justify-content:center}
+      .members{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:500px){.members{grid-template-columns:1fr}.photo-frame{transform:none}section{padding:65px 16px}}
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div class="orb one"></div><div class="orb two"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="tag">One Team • One Goal • One Success</div>
+        <h1>OUR <span>GROUP</span></h1>
+        <p class="subtitle">A creative little space for our classmates, our memories, and the teamwork that makes our group stronger.</p>
+        <div class="buttons">
+          <button class="primary" onclick="showMembers()">Meet Our Group ↓</button>
+          <a class="btn secondary" href="#photo">View Photo</a>
+        </div>
+      </div>
+      <div class="photo-frame" id="photo">
+        <img src="group-photo.jpeg" alt="Our group photo">
+      </div>
+    </div>
+  </main>
+
+  <section id="membersSection">
+    <div class="wrap">
+      <h2 class="section-title">Meet the Team</h2>
+      <p class="section-sub">Seven classmates. One team. Countless memories.</p>
+      <div class="members">
+        <article class="card"><div class="number">01</div><h3>Alrodznie J. Muhogil</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">02</div><h3>Christell Moe D. Prieto</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">03</div><h3>Rafael O. Louganos</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">04</div><h3>Haide K. Amod</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">05</div><h3>Johrey N. Mahumoc</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">06</div><h3>Berthorin J. Asori</h3><div class="role">Member</div></article>
+        <article class="card"><div class="number">07</div><h3>Glydel Suon</h3><div class="role">Member</div></article>
+      </div>
+      <div class="quote">
+        <p>“Together we achieve more.”</p>
+        <small>Our group • Our story • Our success</small>
+      </div>
+    </div>
+  </section>
+
+  <footer>Made with teamwork ✦ <span id="year"></span></footer>
+
+  <script>
+    function showMembers(){
+      const section=document.getElementById('membersSection');
+      section.scrollIntoView({behavior:'smooth'});
+    }
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
